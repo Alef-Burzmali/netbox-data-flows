@@ -8,7 +8,7 @@ Indirect and tagged matching for object alias membership, based on parent prefix
 
 ### Major changes
 
-* Dropping support for NetBox 4.6.
+* Adding support for NetBox 4.8. Dropping support for NetBox 4.6.
 * Indirect matching based on parent Prefix or IP Range when identifying applicable objet aliases.
 * Device and virtual machine tags to match primary, oob or all assigned IP addresses to an object alias dynamically.
 
