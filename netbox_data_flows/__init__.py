@@ -1,6 +1,6 @@
 from netbox.plugins import PluginConfig
 
-__version__ = "1.6.0"
+__version__ = "1.6.1"
 
 
 class DataFlowsConfig(PluginConfig):
@@ -16,7 +16,7 @@ class DataFlowsConfig(PluginConfig):
         "application_custom_field": None,
     }
     min_version = "4.7.1"
-    max_version = "4.7.99"
+    max_version = "4.8.99"
 
 
 config = DataFlowsConfig

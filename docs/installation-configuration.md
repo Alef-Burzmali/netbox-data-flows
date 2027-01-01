@@ -24,10 +24,6 @@ Once installed, go to the [quick start guide](quick-start.md) to discover how to
 
 Only the latest version of the plugin is officially supported. The test suite is run on the latest patch version of the current version of NetBox, and the previous minor one (if no breaking compatibility change).
 
-> [!WARNING]
-> The plugin uses some classes that are not explicitely exported in
-NetBox's plugin API, such as MPTT Tree-based models. Upward compatiblity is therefore not fully guaranteed.
-
 ### Dependencies
 
 * NetBox

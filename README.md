@@ -45,6 +45,7 @@ Instructions to install, configure, update or uninstall the plugin can be found 
 
 | netbox version | netbox-data-flows version     |
 | -------------- | ----------------------------- |
+| >= 4.8.0       | >= v1.6.1                     |
 | >= 4.7.0       | >= v1.5.4                     |
 | >= 4.6.0       | >= v1.5.2, < v1.6.0           |
 | >= 4.5.0       | >= v1.4.1, < v1.5.3           |
